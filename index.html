@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Happy Birthday Oscar!">
+    <meta property="og:description" content="Celebrating Oscar's 11th Birthday - Cricket Star!">
+    <meta property="og:image" content="https://cdn.simulationtheory.ai/gasset/?asset=sprite&prompt=cartoon blonde boy playing cricket swinging bat happy&w=200&h=200&style=pixel_art">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="https://cdn.simulationtheory.ai/gasset/?asset=sprite&prompt=cricket ball red&w=32&h=32&transparent=true&style=pixel_art">
+    <title>🎉 Happy Birthday Oscar! 🏏</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="/chat/cdn/animate.min.css" rel="stylesheet">
+    <style>
+        @keyframes fall {
+            0% { transform: translateY(-100%) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(720deg); opacity: 0.8; }
+        }
+        .confetti {
+            position: fixed;
+            top: -20px;
+            animation: fall linear forwards;
+            pointer-events: none;
+            z-index: 100;
+        }
+        @keyframes bounce-slow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .bounce-slow {
+            animation: bounce-slow 2s ease-in-out infinite;
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        .wiggle {
+            animation: wiggle 0.5s ease-in-out infinite;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen overflow-x-hidden">
+    <div id="confetti-container"></div>
+    
+    <div class="container mx-auto px-4 py-8 relative z-10">
+        <header class="text-center mb-8">
+            <h1 class="text-5xl md:text-7xl font-bold text-white drop-shadow-lg animate__animated animate__bounceInDown">
+                🎉 Happy Birthday Oscar! 🎉
+            </h1>
+            <p class="text-2xl md:text-3xl text-yellow-300 mt-4 animate__animated animate__fadeInUp animate__delay-1s font-semibold">
+                You're 11 years old! 🎂
+            </p>
+        </header>
+
+        <div class="flex flex-col items-center justify-center">
+            <div class="bg-white/20 backdrop-blur-sm rounded-3xl p-8 shadow-2xl max-w-2xl w-full animate__animated animate__zoomIn animate__delay-1s">
+                <div class="flex justify-center mb-6">
+                    <div class="bounce-slow">
+
+                        <img 
+                            src="https://cdn.simulationtheory.ai/gasset/?asset=img&prompt=caricature cartoon of happy 11 year old boy with blonde hair holding one cricket bat with both hands in batting stance wearing white cricket uniform big smile exaggerated features fun style&w=400&h=400&style=cartoon" 
+                            alt="Oscar playing cricket"
+                            class="w-64 h-64 md:w-80 md:h-80 rounded-full border-8 border-yellow-400 shadow-xl object-cover"
+                            onerror="this.src='https://cdn.simulationtheory.ai/gasset/?asset=sprite&prompt=blonde boy holding cricket bat with both hands&w=300&h=300'"
+                        >
+        
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+                        🏏 Cricket Superstar! 🏏
+                    </h2>
+                    <p class="text-xl text-white/90 mb-6">
+                        Here's to the best cricketer we know!
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                    <div class="bg-green-500/80 rounded-2xl p-4 text-center transform hover:scale-105 transition-transform">
+                        <span class="text-4xl">🏏</span>
+                        <p class="text-white font-bold mt-2">Future Captain</p>
+                    </div>
+                    <div class="bg-blue-500/80 rounded-2xl p-4 text-center transform hover:scale-105 transition-transform">
+                        <span class="text-4xl">⭐</span>
+                        <p class="text-white font-bold mt-2">Age: 11</p>
+                    </div>
+                    <div class="bg-red-500/80 rounded-2xl p-4 text-center transform hover:scale-105 transition-transform">
+                        <span class="text-4xl">🎯</span>
+                        <p class="text-white font-bold mt-2">Top Scorer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-yellow-400 rounded-2xl p-6 max-w-lg w-full animate__animated animate__fadeInUp animate__delay-2s">
+                <h3 class="text-2xl font-bold text-purple-800 text-center mb-4">🎁 Birthday Wishes 🎁</h3>
+                <ul class="text-purple-900 space-y-2 text-lg">
+                    <li class="flex items-center gap-2"><span>🏆</span> May you hit every six!</li>
+                    <li class="flex items-center gap-2"><span>🌟</span> May all your dreams come true!</li>
+                    <li class="flex items-center gap-2"><span>🎂</span> Have the best birthday ever!</li>
+                    <li class="flex items-center gap-2"><span>❤️</span> We love you, Oscar!</li>
+                </ul>
+            </div>
+
+            <button 
+                id="celebrateBtn"
+                class="mt-8 bg-gradient-to-r from-pink-500 to-yellow-500 hover:from-pink-600 hover:to-yellow-600 text-white font-bold text-xl px-8 py-4 rounded-full shadow-lg transform hover:scale-110 transition-all duration-300 wiggle"
+            >
+                🎊 Click to Celebrate! 🎊
+            </button>
+        </div>
+
+        <footer class="text-center mt-12 text-white/80">
+            <p class="text-lg">🏏 Keep swinging for the stars, Oscar! 🏏</p>
+        </footer>
+    </div>
+
+    <audio id="celebrationSound" preload="auto">
+        <source src="https://cdn.simulationtheory.ai/gasset/?asset=sound&prompt=happy birthday celebration party cheers" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const colors = ['#ff6b6b', '#feca57', '#48dbfb', '#ff9ff3', '#54a0ff', '#5f27cd', '#00d2d3', '#1dd1a1', '#ff9f43', '#ee5a24'];
+        const shapes = ['●', '■', '▲', '★', '♦', '🏏', '🎾'];
+        
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.color = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            confetti.textContent = shapes[Math.floor(Math.random() * shapes.length)];
+            
+            document.getElementById('confetti-container').appendChild(confetti);
+            
+            setTimeout(() => confetti.remove(), 5000);
+        }
+
+        function startConfetti() {
+            for (let i = 0; i < 30; i++) {
+                setTimeout(createConfetti, i * 100);
+            }
+        }
+
+        startConfetti();
+        setInterval(createConfetti, 200);
+
+        document.getElementById('celebrateBtn').addEventListener('click', function() {
+            for (let i = 0; i < 50; i++) {
+                setTimeout(createConfetti, i * 50);
+            }
+            
+            const sound = document.getElementById('celebrationSound');
+            sound.currentTime = 0;
+            sound.play().catch(e => console.log('Audio play failed:', e));
+            
+            this.classList.add('animate__animated', 'animate__tada');
+            setTimeout(() => {
+                this.classList.remove('animate__animated', 'animate__tada');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
